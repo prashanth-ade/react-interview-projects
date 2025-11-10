@@ -1,13 +1,16 @@
 
 import './App.css'
 import Accoridian from './components/accoridian/Accoridian'
+import RandomColor from './components/random-color/RandomColor'
 
 
 function App() {
 
   return (
     <>
-      <Accoridian />
+      {/* <Accoridian /> */}
+
+      <RandomColor />
     </>
   )
 }
